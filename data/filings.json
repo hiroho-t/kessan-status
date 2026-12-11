@@ -1,5 +1,5 @@
 {
- "last_scanned": "2026-12-10",
+ "last_scanned": "2026-12-11",
  "reports": {
   "E00004": {
    "docID": "S100YYEO",
@@ -1100,10 +1100,10 @@
    "docDescription": "有価証券報告書－第68期(2025/01/01－2025/12/31)"
   },
   "E00422": {
-   "docID": "S100X978",
-   "periodEnd": "2025-09-20",
-   "submitDateTime": "2025-12-10 16:00",
-   "docDescription": "有価証券報告書－第74期(2024/09/21－2025/09/20)"
+   "docID": "S100ZLO1",
+   "periodEnd": "2026-09-20",
+   "submitDateTime": "2026-12-11 14:02",
+   "docDescription": "有価証券報告書－第75期(2025/09/21－2026/09/20)"
   },
   "E00424": {
    "docID": "S100XYDT",
@@ -5282,10 +5282,10 @@
    "docDescription": "有価証券報告書－第56期(2025/01/01－2025/12/31)"
   },
   "E01682": {
-   "docID": "S100XB87",
-   "periodEnd": "2025-09-30",
-   "submitDateTime": "2025-12-18 15:14",
-   "docDescription": "有価証券報告書－第47期(2024/10/01－2025/09/30)"
+   "docID": "S100ZMZX",
+   "periodEnd": "2026-09-30",
+   "submitDateTime": "2026-12-11 15:06",
+   "docDescription": "有価証券報告書－第48期(2025/10/01－2026/09/30)"
   },
   "E01683": {
    "docID": "S100YDUY",
@@ -12920,10 +12920,10 @@
    "docDescription": "有価証券報告書－第54期(2025/04/01－2026/03/31)"
   },
   "E04807": {
-   "docID": "S100X9LY",
-   "periodEnd": "2025-09-30",
-   "submitDateTime": "2025-12-11 14:30",
-   "docDescription": "有価証券報告書－第59期(2024/10/01－2025/09/30)"
+   "docID": "S100ZN92",
+   "periodEnd": "2026-09-30",
+   "submitDateTime": "2026-12-11 10:16",
+   "docDescription": "有価証券報告書－第60期(2025/10/01－2026/09/30)"
   },
   "E04815": {
    "docID": "S100YIII",
@@ -15656,10 +15656,10 @@
    "docDescription": "有価証券報告書－第27期(2025/07/01－2026/06/30)"
   },
   "E23492": {
-   "docID": "S100X9BV",
-   "periodEnd": "2025-09-30",
-   "submitDateTime": "2025-12-10 11:38",
-   "docDescription": "有価証券報告書－第56期(2024/10/01－2025/09/30)"
+   "docID": "S100ZNAP",
+   "periodEnd": "2026-09-30",
+   "submitDateTime": "2026-12-11 15:17",
+   "docDescription": "有価証券報告書－第57期(2025/10/01－2026/09/30)"
   },
   "E23634": {
    "docID": "S100XRZ8",
@@ -16916,10 +16916,10 @@
    "docDescription": "有価証券報告書－第38期(2025/04/01－2026/03/31)"
   },
   "E30996": {
-   "docID": "S100XAH0",
-   "periodEnd": "2025-09-30",
-   "submitDateTime": "2025-12-15 17:04",
-   "docDescription": "有価証券報告書－第25期(2024/10/01－2025/09/30)"
+   "docID": "S100ZNIV",
+   "periodEnd": "2026-09-30",
+   "submitDateTime": "2026-12-11 17:00",
+   "docDescription": "有価証券報告書－第26期(2025/10/01－2026/09/30)"
   },
   "E30998": {
    "docID": "S100XU1F",
