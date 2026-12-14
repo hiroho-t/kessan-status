@@ -1,5 +1,5 @@
 {
- "last_scanned": "2026-12-13",
+ "last_scanned": "2026-12-14",
  "reports": {
   "E00004": {
    "docID": "S100YYEO",
@@ -6332,10 +6332,10 @@
    "docDescription": "有価証券報告書－第70期(2025/01/01－2025/12/31)"
   },
   "E01997": {
-   "docID": "S100XAGE",
-   "periodEnd": "2025-09-30",
-   "submitDateTime": "2025-12-15 14:49",
-   "docDescription": "有価証券報告書－第88期(2024/10/01－2025/09/30)"
+   "docID": "S100ZNQW",
+   "periodEnd": "2026-09-30",
+   "submitDateTime": "2026-12-14 14:12",
+   "docDescription": "有価証券報告書－第89期(2025/10/01－2026/09/30)"
   },
   "E01998": {
    "docID": "S100XU36",
@@ -12182,10 +12182,10 @@
    "docDescription": "有価証券報告書－第76期(2025/04/01－2026/03/31)"
   },
   "E04275": {
-   "docID": "S100XAIS",
-   "periodEnd": "2025-09-30",
-   "submitDateTime": "2025-12-17 15:27",
-   "docDescription": "有価証券報告書－第78期(2024/10/01－2025/09/30)"
+   "docID": "S100ZNQ5",
+   "periodEnd": "2026-09-30",
+   "submitDateTime": "2026-12-14 13:36",
+   "docDescription": "有価証券報告書－第79期(2025/10/01－2026/09/30)"
   },
   "E04283": {
    "docID": "S100YA7K",
@@ -15524,10 +15524,10 @@
    "docDescription": "有価証券報告書－第28期(2025/01/01－2025/12/31)"
   },
   "E22042": {
-   "docID": "S100X9E8",
-   "periodEnd": "2025-09-30",
-   "submitDateTime": "2025-12-12 15:00",
-   "docDescription": "有価証券報告書－第64期(2024/10/01－2025/09/30)"
+   "docID": "S100ZMSD",
+   "periodEnd": "2026-09-30",
+   "submitDateTime": "2026-12-14 15:04",
+   "docDescription": "有価証券報告書－第65期(2025/10/01－2026/09/30)"
   },
   "E22049": {
    "docID": "S100Y5RH",
@@ -21884,10 +21884,10 @@
    "docDescription": "有価証券報告書－第25期(2024/10/01－2025/09/30)"
   },
   "E38864": {
-   "docID": "S100XBLH",
-   "periodEnd": "2025-09-30",
-   "submitDateTime": "2025-12-19 15:37",
-   "docDescription": "有価証券報告書－第10期(2024/10/01－2025/09/30)"
+   "docID": "S100ZNOW",
+   "periodEnd": "2026-09-30",
+   "submitDateTime": "2026-12-14 15:30",
+   "docDescription": "有価証券報告書－第11期(2025/10/01－2026/09/30)"
   },
   "E38895": {
    "docID": "S100Y6K8",
@@ -23767,13 +23767,6 @@
    "docID": "S100XBVM",
    "code": "5586",
    "name": "Ｌａｂｏｒｏ．ＡＩ",
-   "industry": "情報・通信業",
-   "reason": "足りない項目: revenue_prev, op_prev, equity_ratio_prev"
-  },
-  "E38864": {
-   "docID": "S100XBLH",
-   "code": "5587",
-   "name": "インバウンドプラットフォーム",
    "industry": "情報・通信業",
    "reason": "足りない項目: revenue_prev, op_prev, equity_ratio_prev"
   },
