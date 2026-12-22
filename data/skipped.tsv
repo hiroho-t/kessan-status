@@ -98,6 +98,7 @@
 7357	ジオコード	サービス業	足りない項目: revenue_prev, op_prev, equity_ratio_prev
 7360	オンデック	サービス業	足りない項目: revenue_prev, op_prev, equity_ratio_prev
 7368	表示灯	サービス業	足りない項目: revenue, revenue_prev, op_prev, equity_ratio_prev
+7376	ＢＣＣ	サービス業	足りない項目: revenue_prev, op_prev, equity_ratio_prev
 7409	ＡｅｒｏＥｄｇｅ	金属製品	足りない項目: revenue_prev, op_prev, equity_ratio_prev
 7462	ＣＡＰＩＴＡ	小売業	足りない項目: revenue_prev, op_prev, equity_ratio_prev
 7505	扶桑電通	卸売業	足りない項目: revenue_prev, op_prev, equity_ratio_prev
@@ -120,7 +121,6 @@
 9215	ＣａＳｙ	サービス業	足りない項目: revenue_prev, op_prev, equity_ratio_prev
 9237	笑美面	サービス業	足りない項目: revenue_prev, op_prev, equity_ratio_prev
 9256	サクシード	サービス業	足りない項目: revenue_prev, op_prev, equity_ratio_prev
-9258	ＣＳ－Ｃ	情報・通信業	足りない項目: revenue_prev, op_prev, equity_ratio_prev
 9343	アイビス	サービス業	足りない項目: revenue_prev, op_prev, equity_ratio_prev
 9344	アクシスコンサルティング	サービス業	足りない項目: revenue_prev, op_prev, equity_ratio_prev
 9419	ワイヤレスゲート	情報・通信業	足りない項目: revenue_prev, op_prev, equity_ratio_prev
