@@ -17,6 +17,7 @@
 2433	博報堂ＤＹホールディングス	サービス業	足りない項目: revenue, revenue_prev
 248A	キッズスター	情報・通信業	足りない項目: revenue_prev, op_prev, equity_ratio_prev
 253A	ＥＴＳグループ	建設業	足りない項目: revenue_prev, op_prev, equity_ratio_prev
+264A	Ｓｃｈｏｏ	サービス業	足りない項目: revenue_prev, op_prev, equity_ratio_prev
 2768	双日	卸売業	足りない項目: op, op_prev
 280A	ＴＭＨ	卸売業	足りない項目: revenue_prev, op_prev, equity_ratio_prev
 299A	クラシル	情報・通信業	足りない項目: revenue_prev, op_prev, equity_ratio_prev
@@ -91,7 +92,6 @@
 6836	ぷらっとホーム	電気機器	足りない項目: revenue_prev, op_prev, equity_ratio_prev
 7011	三菱重工業	機械	足りない項目: op, op_prev
 7074	トゥエンティーフォーセブンホールディングス	サービス業	足りない項目: revenue_prev, op_prev, equity_ratio_prev
-7076	名南Ｍ＆Ａ	サービス業	足りない項目: revenue_prev, op_prev, equity_ratio_prev
 7096	ステムセル研究所	医薬品	足りない項目: revenue_prev, op_prev, equity_ratio_prev
 7357	ジオコード	サービス業	足りない項目: revenue_prev, op_prev, equity_ratio_prev
 7360	オンデック	サービス業	足りない項目: revenue_prev, op_prev, equity_ratio_prev
@@ -119,6 +119,7 @@
 9215	ＣａＳｙ	サービス業	足りない項目: revenue_prev, op_prev, equity_ratio_prev
 9237	笑美面	サービス業	足りない項目: revenue_prev, op_prev, equity_ratio_prev
 9256	サクシード	サービス業	足りない項目: revenue_prev, op_prev, equity_ratio_prev
+9342	スマサポ	サービス業	足りない項目: revenue_prev, op_prev, equity_ratio_prev
 9343	アイビス	サービス業	足りない項目: revenue_prev, op_prev, equity_ratio_prev
 9344	アクシスコンサルティング	サービス業	足りない項目: revenue_prev, op_prev, equity_ratio_prev
 9419	ワイヤレスゲート	情報・通信業	足りない項目: revenue_prev, op_prev, equity_ratio_prev
