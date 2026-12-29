@@ -1,5 +1,5 @@
 {
- "last_scanned": "2026-12-28",
+ "last_scanned": "2026-12-29",
  "reports": {
   "E00004": {
    "docID": "S100YYEO",
@@ -2108,10 +2108,10 @@
    "docDescription": "有価証券報告書－第61期(2025/04/01－2026/03/31)"
   },
   "E00745": {
-   "docID": "S100XDIK",
-   "periodEnd": "2025-09-30",
-   "submitDateTime": "2025-12-26 13:39",
-   "docDescription": "有価証券報告書－第24期(2024/10/01－2025/09/30)"
+   "docID": "S100ZR2Z",
+   "periodEnd": "2026-09-30",
+   "submitDateTime": "2026-12-28 16:45",
+   "docDescription": "有価証券報告書－第25期(2025/10/01－2026/09/30)"
   },
   "E00748": {
    "docID": "S100XI2U",
@@ -6602,10 +6602,10 @@
    "docDescription": "有価証券報告書－第53期(2025/04/01－2026/03/31)"
   },
   "E02075": {
-   "docID": "S100XCO8",
-   "periodEnd": "2025-09-30",
-   "submitDateTime": "2025-12-26 10:54",
-   "docDescription": "有価証券報告書－第44期(2024/10/01－2025/09/30)"
+   "docID": "S100ZQX7",
+   "periodEnd": "2026-09-30",
+   "submitDateTime": "2026-12-28 10:51",
+   "docDescription": "有価証券報告書－第45期(2025/10/01－2026/09/30)"
   },
   "E02076": {
    "docID": "S100YF8D",
@@ -9242,10 +9242,10 @@
    "docDescription": "有価証券報告書－第72期(2025/07/01－2026/06/30)"
   },
   "E02922": {
-   "docID": "S100XAH7",
-   "periodEnd": "2025-09-30",
-   "submitDateTime": "2025-12-23 15:52",
-   "docDescription": "有価証券報告書－第42期(2024/10/01－2025/09/30)"
+   "docID": "S100ZR4N",
+   "periodEnd": "2026-09-30",
+   "submitDateTime": "2026-12-28 17:08",
+   "docDescription": "有価証券報告書－第43期(2025/10/01－2026/09/30)"
   },
   "E02923": {
    "docID": "S100Y4Z8",
@@ -10760,10 +10760,10 @@
    "docDescription": "有価証券報告書－第36期(2025/01/01－2025/12/31)"
   },
   "E03485": {
-   "docID": "S100XCZ1",
-   "periodEnd": "2025-09-30",
-   "submitDateTime": "2025-12-25 11:57",
-   "docDescription": "有価証券報告書－第27期(2024/10/01－2025/09/30)"
+   "docID": "S100ZQYA",
+   "periodEnd": "2026-09-30",
+   "submitDateTime": "2026-12-28 11:51",
+   "docDescription": "有価証券報告書－第28期(2025/10/01－2026/09/30)"
   },
   "E03487": {
    "docID": "S100YFXN",
@@ -14210,10 +14210,10 @@
    "docDescription": "有価証券報告書－第57期(2025/04/01－2026/03/31)"
   },
   "E05336": {
-   "docID": "S100XDG9",
-   "periodEnd": "2025-09-30",
-   "submitDateTime": "2025-12-26 15:00",
-   "docDescription": "有価証券報告書－第46期(2024/10/01－2025/09/30)"
+   "docID": "S100ZQYH",
+   "periodEnd": "2026-09-30",
+   "submitDateTime": "2026-12-28 13:08",
+   "docDescription": "有価証券報告書－第47期(2025/10/01－2026/09/30)"
   },
   "E05340": {
    "docID": "S100ZO9R",
@@ -23304,6 +23304,13 @@
    "name": "ソフトバンクグループ",
    "industry": "情報・通信業",
    "reason": "足りない項目: op, op_prev"
+  },
+  "E02922": {
+   "docID": "S100ZR4N",
+   "code": "2667",
+   "name": "イメージワン",
+   "industry": "卸売業",
+   "reason": "足りない項目: revenue_prev, op_prev, equity_ratio_prev"
   },
   "E02958": {
    "docID": "S100Y9EI",
